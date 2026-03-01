@@ -1,0 +1,10 @@
+<!--pages/fuunction/function.wxml-->
+<!-- <text>pages/fuunction/function.wxml</text> -->
+<view class="container">
+  <view class="topBar">
+    <view class="about" bind:tap="gotoAbout"><text>{{content.text9}}</text></view>
+    <view class="changeLanguage" bind:tap="changeLanguage">EN|中文</view>
+  </view>
+  <view class="title"><text>{{content.text1}}</text></view>
+  <view class="option" bind:tap="gotoQuery"><text>{{content.text2}}</text></view>
+</view>

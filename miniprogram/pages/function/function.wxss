@@ -1,0 +1,49 @@
+/* pages/fuunction/function.wxss */
+
+page {
+  padding-bottom: 60rpx;
+  background-color: #fff;
+}
+.container {
+  width: 100%;
+  height: 100%;
+  align-items: center;
+}
+.title {
+  margin-bottom: 50rpx;
+  margin-top: 40rpx;
+  font-size: 50rpx;
+  font-weight: 800;
+}
+.option {
+  width: 80%;
+  text-align: center;
+  color: white;
+  border-radius: 5px;
+  font-size: 26rpx;
+  font-weight: 600;
+  padding: 16rpx 0rpx;
+  box-sizing: border-box;
+  background-color: #07c160;
+  border: 1px solid #07c160;
+  color: #000000;
+  font-size: 32rpx;
+}
+.changeLanguage {
+  margin-left: auto;
+  margin-right: 20rpx;
+  border: 2px solid #07c160;
+  padding: 5rpx;
+}
+.about {
+  margin-left: 20rpx;
+  margin-right: auto;
+  border: 2px solid #07c160;
+  padding: 5rpx;
+}
+.topBar {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10rpx;
+  width: 100%;
+}

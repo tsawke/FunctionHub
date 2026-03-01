@@ -1,0 +1,5 @@
+<!--pages/About/about.wxml-->
+<!-- <view>111</view> -->
+<view class="container">
+  <towxml nodes="{{article}}"/>
+</view>
